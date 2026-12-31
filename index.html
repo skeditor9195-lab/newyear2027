@@ -1,0 +1,410 @@
+<html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy New Year 2027 Wishes</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: radial-gradient(circle at top,#29104d,#08051c 65%,#000);
+  color: white;
+  min-height: 100vh;
+  overflow-x: hidden;
+  text-align: center;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 25px 15px;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  position: relative;
+  z-index: 2;
+}
+
+.page.active {
+  display: flex;
+  animation: appear 1s ease;
+}
+
+@keyframes appear {
+  from {opacity:0; transform:translateY(25px);}
+  to {opacity:1; transform:translateY(0);}
+}
+
+.card {
+  width: 100%;
+  max-width: 550px;
+  padding: 30px 20px;
+  border: 1px solid #ffca6b;
+  border-radius: 25px;
+  background: rgba(255,255,255,.08);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 0 35px #b44aff55;
+}
+
+h1 {
+  font-size: clamp(32px,8vw,55px);
+  color: #ffd56a;
+  text-shadow: 0 0 20px #ff8c00;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #ffda86;
+  margin: 15px 0;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.9;
+  margin: 15px 0;
+}
+
+input {
+  width: 100%;
+  padding: 16px;
+  border-radius: 12px;
+  border: 2px solid #ffce72;
+  outline: none;
+  font-size: 18px;
+  text-align: center;
+  margin: 20px 0;
+  background: #fff;
+  color: #222;
+}
+
+button {
+  padding: 14px 24px;
+  margin: 8px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(45deg,#ff9d00,#ffdc75);
+  color: #240b34;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 0 20px #ffb52e88;
+  transition: .3s;
+}
+
+button:hover {
+  transform: scale(1.07);
+  box-shadow: 0 0 30px #ffca55;
+}
+
+.shayari {
+  color: #ffe3ad;
+  font-size: 19px;
+  margin: 20px 0;
+}
+
+.receiver {
+  color: #70eaff;
+  font-size: clamp(27px,7vw,42px);
+  overflow-wrap: anywhere;
+  text-shadow: 0 0 15px #00bfff;
+}
+
+.signature {
+  color: #ffcf70;
+  font-size: 20px;
+  margin-top: 25px;
+}
+
+.creator {
+  margin-top: 25px;
+  color: #b7a3ff;
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+
+#particles {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.star {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: #ffe58a;
+  border-radius: 50%;
+  box-shadow: 0 0 12px #ffca55;
+  animation: fall linear infinite;
+}
+
+@keyframes fall {
+  from {transform:translateY(-20px);opacity:1;}
+  to {transform:translateY(110vh);opacity:0;}
+}
+
+#player {
+  position: fixed;
+  width: 1px;
+  height: 1px;
+  opacity: .01;
+  bottom: 0;
+  left: 0;
+}
+
+@media(max-width:480px) {
+  .card {padding:25px 15px;}
+  p {font-size:16px;}
+  button {font-size:14px;}
+}
+</style>
+</head>
+
+<body>
+
+<div id="particles"></div>
+
+<!-- YOUTUBE BACKGROUND PLAYER -->
+<div id="player"></div>
+
+<!-- FIRST PAGE -->
+<section class="page active" id="page1">
+
+<div class="card">
+
+<h1>🎉 नया साल 2027 🎉</h1>
+
+<h2>✨ खुशियों का नया सफर ✨</h2>
+
+<p>
+नया साल आपके जीवन में नई उम्मीदें,
+नई खुशियाँ और नई कामयाबियाँ लेकर आए।
+</p>
+
+<p>💖 नीचे अपना नाम लिखें 💖</p>
+
+<input
+type="text"
+id="senderName"
+placeholder="अपना नाम English में लिखें"
+maxlength="35"
+autocomplete="name"
+>
+
+<button onclick="createWish()">
+🎁 शुभकामनाएँ बनाएं
+</button>
+
+<p style="font-size:13px;color:#ccc">
+अपना नाम लिखें और दोस्तों के साथ शेयर करें।
+</p>
+
+<div class="creator">CREATE BY SKEDITOR9195</div>
+
+</div>
+</section>
+
+<!-- SECOND PAGE -->
+<section class="page" id="page2">
+
+<div class="card">
+
+<h1>🎆 Happy New Year 2027 🎆</h1>
+
+<h2>✨ विशेष शुभकामनाएँ ✨</h2>
+
+<p>💝 <span id="showName" class="receiver"></span> 💝</p>
+
+<p>
+की तरफ से आपको और आपके पूरे परिवार को
+नववर्ष 2027 की हार्दिक शुभकामनाएँ!
+</p>
+
+<div class="shayari">
+🌹 बीते साल की यादों को दिल में सजाए रखना,<br>
+नए साल की खुशियों से रिश्ता बनाए रखना।<br>
+हर दिन हो आपका रोशन सितारों की तरह,<br>
+हँसते रहना और सबको हँसाते रहना। 🌹
+</div>
+
+<h2>🥳 नया साल मुबारक हो 🥳</h2>
+
+<p>
+ईश्वर करे आपके जीवन में सुख, शांति,
+समृद्धि और सफलता हमेशा बनी रहे।
+आपके परिवार का हर सपना पूरा हो।
+</p>
+
+<div class="signature">
+❤️ ढेर सारा प्यार और शुभकामनाएँ ❤️
+</div>
+
+<button onclick="shareWish()">
+📲 WhatsApp पर शेयर करें
+</button>
+
+<button onclick="copyWish()">
+📋 संदेश कॉपी करें
+</button>
+
+<br>
+
+<button onclick="goBack()">
+⬅ वापस जाएँ
+</button>
+
+<div class="creator">CREATE BY SKEDITOR9195</div>
+
+</div>
+</section>
+
+<script>
+// FIREWORKS / FALLING STARS
+for(let i=0;i<45;i++){
+  let star=document.createElement("div");
+  star.className="star";
+  star.style.left=Math.random()*100+"%";
+  star.style.animationDuration=(3+Math.random()*6)+"s";
+  star.style.animationDelay=Math.random()*5+"s";
+  document.getElementById("particles").appendChild(star);
+}
+
+// NAME AND PAGE
+function safeName(name){
+  return name.trim().replace(/\s+/g," ");
+}
+
+function createWish(){
+  let name=safeName(document.getElementById("senderName").value);
+
+  if(!name){
+    alert("कृपया अपना नाम English में लिखें!");
+    return;
+  }
+
+  document.getElementById("showName").textContent=name;
+  showPage("page2");
+  history.pushState({page:2},"","#wish");
+}
+
+function showPage(id){
+  document.querySelectorAll(".page").forEach(p=>{
+    p.classList.remove("active");
+  });
+  document.getElementById(id).classList.add("active");
+  window.scrollTo(0,0);
+}
+
+function goBack(){
+  showPage("page1");
+  history.pushState({page:1},"",location.pathname);
+}
+
+window.addEventListener("popstate",()=>{
+  showPage("page1");
+});
+
+// SHARE MESSAGE
+function getMessage(){
+  let name=document.getElementById("showName").textContent;
+  return `🎉 Happy New Year 2027 🎉
+
+❤️ ${name} की तरफ से आपको और आपके पूरे परिवार को नववर्ष की हार्दिक शुभकामनाएँ!
+
+🌹 बीते साल की यादों को दिल में सजाए रखना,
+नए साल की खुशियों से रिश्ता बनाए रखना।
+हर दिन हो आपका रोशन सितारों की तरह,
+हँसते रहना और सबको हँसाते रहना। 🌹
+
+ईश्वर करे आपके जीवन में सुख, शांति और समृद्धि बनी रहे।
+
+✨ नया साल मुबारक हो! ✨
+
+Create by SKEDITOR9195`;
+}
+
+async function shareWish(){
+  let message=getMessage();
+
+  if(navigator.share){
+    try{
+      await navigator.share({
+        title:"Happy New Year 2027",
+        text:message,
+        url:location.href
+      });
+    }catch(e){}
+  }else{
+    window.open(
+      "https://wa.me/?text="+encodeURIComponent(message+" "+location.href),
+      "_blank"
+    );
+  }
+}
+
+async function copyWish(){
+  try{
+    await navigator.clipboard.writeText(getMessage());
+    alert("शुभकामना संदेश कॉपी हो गया!");
+  }catch(e){
+    alert("कॉपी करने के लिए शेयर बटन का इस्तेमाल करें।");
+  }
+}
+
+// YOUTUBE PLAYER
+let playerReady=false;
+let playRequested=false;
+
+function loadYouTube(){
+  if(document.getElementById("yt-api")) return;
+  let tag=document.createElement("script");
+  tag.id="yt-api";
+  tag.src="https://www.youtube.com/iframe_api";
+  document.body.appendChild(tag);
+}
+
+function onYouTubeIframeAPIReady(){
+  window.player=new YT.Player("player",{
+    videoId:"YbR6XEfcVWE",
+    playerVars:{
+      autoplay:1,
+      loop:1,
+      playlist:"YbR6XEfcVWE",
+      controls:0,
+      playsinline:1
+    },
+    events:{
+      onReady:function(event){
+        playerReady=true;
+        event.target.mute();
+        event.target.playVideo();
+      }
+    }
+  });
+}
+
+loadYouTube();
+
+// MOBILE BROWSERS REQUIRE USER INTERACTION FOR SOUND
+function startMusic(){
+  if(playerReady && window.player){
+    window.player.unMute();
+    window.player.playVideo();
+  }
+}
+
+document.addEventListener("click",startMusic,{once:true});
+
+</script>
+
+</body>
+</html>
